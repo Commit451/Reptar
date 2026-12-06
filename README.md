@@ -1,7 +1,7 @@
 # Reptar
 Roaring [RxJava](https://github.com/ReactiveX/RxJava). A collection of useful RxJava 2.X classes.
 
-[![Build Status](https://travis-ci.org/Commit451/Reptar.svg?branch=master)](https://travis-ci.org/Commit451/Reptar) [![](https://jitpack.io/v/Commit451/Reptar.svg)](https://jitpack.io/#Commit451/Reptar)
+[![CI](https://github.com/Commit451/Reptar/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Commit451/Reptar/actions/workflows/ci.yml) [![](https://jitpack.io/v/Commit451/Reptar.svg)](https://jitpack.io/#Commit451/Reptar)
 
 # Gradle Dependency
 Add the jitpack url to the project:
